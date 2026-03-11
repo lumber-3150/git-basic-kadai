@@ -1,0 +1,32 @@
+PS C:\> mkdir git_challenge
+
+
+    ディレクトリ: C:\
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026/03/11     12:00                git_challenge
+
+
+PS C:\> cd git_challenge
+
+PS C:\git_challenge> git init
+Initialized empty Git repository in C:/git_challenge/.git/
+
+PS C:\git_challenge> git add hello_world.txt
+
+PS C:\git_challenge> git commit -m "hello, world.txtを追加"
+[main (root-commit) 7c7b6d6] hello, world.txtを追加
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hello_world.txt
+
+PS C:\git_challenge> git add hello_world.txt
+
+PS C:\git_challenge> git commit -m "日本語訳を追記"
+[main 6ef6988] 日本語訳を追記
+ 1 file changed, 2 insertions(+)
+
+PS C:\git_challenge> git log --oneline
+6ef6988 (HEAD -> main) 日本語訳を追記
+7c7b6d6 hello, world.txtを追加
